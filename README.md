@@ -23,11 +23,12 @@
 | 8 | 데이터 스누핑과 계절성 | [W08](계량투자강의_10주과정_II판_보완판/W08_데이터스누핑과계절성_II판/W08_Lecture.md) | [PDF](계량투자강의_10주과정_강의덱/W08_데이터스누핑과계절성_강의덱.pdf) |
 | 9 | 어디에나 있는 가치와 모멘텀: 여덟 시장, 요인 결합, 낙폭 | [W09](계량투자강의_10주과정_II판_보완판/W09_가치와모멘텀_여덟시장·요인결합·낙폭/W09_Lecture.md) | [PDF](계량투자강의_10주과정_강의덱/W09_가치와모멘텀_여덟시장·요인결합·낙폭_강의덱.pdf) |
 | 10 | 거래비용과 운용 규모 한도 | [W10](계량투자강의_10주과정_II판_보완판/W10_거래비용과운용규모한도/W10_Lecture.md) | [PDF](계량투자강의_10주과정_강의덱/W10_거래비용과운용규모한도_강의덱.pdf) |
+| 보조 | 데이터를 원천에서 받기: Ken French · AQR (Claude Code) | — | [PDF](계량투자강의_10주과정_강의덱/S01_데이터원천받기_KenFrench·AQR_보조강의덱.pdf) |
 
 주차 폴더마다 `WNN_Lecture.md`(강의), `WNN_Problems.md`(문제), `WNN_Problems_Solutions.md`(풀이), `WNN_Lab.md`(Claude Code 실습), `images/`가 있다.
 
 ## 원자료
 
-과제와 데이터는 미국 경영대학원 계량투자 과목의 Problem Set 1–10을 바탕으로 한다. 실습은 공개 저장소 [cosmoSEucl/Quantitative_Investing](https://github.com/cosmoSEucl/Quantitative_Investing)(MIT)의 데이터를 Claude Code가 내려받아 쓰도록 짰다. 데이터는 Ken French 데이터 라이브러리 계열의 포트폴리오 수익률이다.
+과제와 데이터는 미국 경영대학원 계량투자 과목의 Problem Set 1–10을 바탕으로 한다. 실습은 공개 저장소 [cosmoSEucl/Quantitative_Investing](https://github.com/cosmoSEucl/Quantitative_Investing)(MIT)의 데이터를 Claude Code가 내려받아 쓰도록 짰다. 데이터는 Ken French 데이터 라이브러리와 AQR 데이터셋의 포트폴리오 · 요인 수익률이다. 원천에서 최신판을 받는 법은 보조 강의덱 S01에 있다.
 
 교육용 자료이며 투자 권유가 아니다.
